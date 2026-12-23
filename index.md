@@ -4,7 +4,7 @@ title: SeaGuard Firewall Privacy Policy
 
 # SeaGuard Firewall Privacy Policy
 
-_Last updated: December 20, 2026_
+_Last updated: December 23, 2026_
 
 
 ## Summary
@@ -13,7 +13,7 @@ SeaGuard Firewall is developed by Biswal Labs. SeaGuard Firewall is a local fire
 
 ## How SeaGuard Firewall uses the VPN permission
 
-SeaGuard Firewall uses Android’s VPN service (VpnService) only to apply the per-app network rules you choose. Traffic of apps you block is dropped on your device. Traffic of other apps is not routed through SeaGuard Firewall, except while the Focus Timer (for a set time or until you turn it off), the “Block all” shortcut or a schedule that blocks all apps is active, when every app is blocked until it ends or you turn it off. While you set a speed limit (Speed Control), the traffic of the other apps, except the apps you keep at full speed, is passed through SeaGuard Firewall on your device so it can be held to the speed you chose; SeaGuard Firewall sends it on, unchanged, straight to where the app was sending it. SeaGuard Firewall does not connect to any remote VPN or proxy server and does not inspect or store the content of your traffic.
+SeaGuard Firewall uses Android’s VPN service (VpnService) only to apply the per-app network rules you choose. Traffic of apps you block is dropped on your device. A blocked app can still look up the address behind a website name (DNS), because Android does this itself through your normal network; the app cannot connect to that address. Traffic of other apps is not routed through SeaGuard Firewall, except while the Focus Timer (for a set time or until you turn it off), the “Block all” shortcut or a schedule that blocks all apps is active, when every app is blocked until it ends or you turn it off. While you set a speed limit (Speed Control), the traffic of the other apps, except the apps you keep at full speed, is passed through SeaGuard Firewall on your device so it can be held to the speed you chose; SeaGuard Firewall sends it on, unchanged, straight to where the app was sending it. SeaGuard Firewall does not connect to any remote VPN or proxy server and does not inspect or store the content of your traffic.
 
 ## Data stored on your device
 
@@ -33,11 +33,11 @@ Backup & Restore and Export CSV create text or a file only when you tap them and
 - **See installed apps (QUERY_ALL_PACKAGES):** to list your apps so you can set a rule for each one.
 - **Notifications:** to show the firewall status, the pause button, new-app alerts, timer reminders and data-limit warnings.
 - **Foreground service:** to keep the firewall running.
-- **Start at boot:** to restore protection after a restart, only if you turn this on.
+- **Start at boot:** to bring protection back after a restart if it was on before, or to tell you that it stayed off. You can turn off Start On Boot in Settings.
 - **Network state:** to apply Wi-Fi and mobile-data rules.
 - **Usage access (PACKAGE_USAGE_STATS):** optional, to show per-app data use, check your data limits, suggest apps that use data in the background and, if you turn them on, fill the extra lines in the status notification.
 - **Display over other apps (SYSTEM_ALERT_WINDOW):** optional, only if you turn on the Smart sidebar, to draw SeaGuard Firewall’s own sidebar at the edge of the screen. SeaGuard Firewall does not see, read or record what other apps show.
-- **Fingerprint (USE_BIOMETRIC):** only if you turn on App Lock, to ask Android to check your fingerprint or face.
+- **Fingerprint (USE_BIOMETRIC and USE_FINGERPRINT):** only if you turn on App Lock, to ask Android to check your fingerprint or face.
 - **Internet:** used only by the Speed Control: while a speed limit is on, SeaGuard Firewall passes the other apps’ own traffic on to where it was going. SeaGuard Firewall sends nothing of its own and uploads nothing.
 - **Vibrate:** for haptic feedback.
 
