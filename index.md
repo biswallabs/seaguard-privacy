@@ -4,7 +4,7 @@ title: SeaGuard Firewall Privacy Policy
 
 # SeaGuard Firewall Privacy Policy
 
-_Last updated: December 23, 2026_
+_Last updated: December 30, 2026_
 
 
 ## Summary
@@ -21,7 +21,7 @@ App Lock uses Android’s own fingerprint, face or screen-lock check. SeaGuard F
 
 ## Data usage
 
-If you open Data Usage and allow Android’s “Usage access”, SeaGuard Firewall reads the data totals Android keeps for each app (how many bytes each app used on Wi-Fi and mobile data) to show them to you. These numbers are read on your device, are not stored by SeaGuard Firewall, and are never uploaded. You can withdraw the permission at any time in Android settings. If you set a daily, weekly or monthly data limit, SeaGuard Firewall compares the totals with it on your device, notifies you at 80% and 100%, and, only if you chose it, blocks the apps you picked until the limit resets. It also uses the split Android keeps between data used while an app is open and while it is closed to suggest apps that use data in the background. All of this happens on your device. To check for a new version, the app asks the Google Play app on your phone; SeaGuard Firewall itself sends nothing.
+If you open Data Usage and allow Android’s “Usage access”, SeaGuard Firewall reads the data totals Android keeps for each app (how many bytes each app used on Wi-Fi and mobile data) to show them to you. These numbers are read on your device and are never uploaded, and SeaGuard Firewall does not store them for each app. In countries whose midnight is not at a full hour of world time (for example India), it keeps the phone’s total for the hour of each midnight on your device for 40 days, so that the numbers of a day are right. You can withdraw the permission at any time in Android settings. If you set a daily, weekly or monthly data limit, SeaGuard Firewall compares the totals with it on your device, notifies you at 80% and 100%, and, only if you chose it, blocks the apps you picked until the limit resets. It also uses the split Android keeps between data used while an app is open and while it is closed to suggest apps that use data in the background. All of this happens on your device. To check for a new version, the app asks the Google Play app on your phone; SeaGuard Firewall itself sends nothing.
 
 ## Backup and export
 
@@ -31,7 +31,7 @@ Backup & Restore and Export CSV create text or a file only when you tap them and
 
 - **VPN (BIND_VPN_SERVICE):** to apply your firewall rules.
 - **See installed apps (QUERY_ALL_PACKAGES):** to list your apps so you can set a rule for each one.
-- **Notifications:** to show the firewall status, the pause button, new-app alerts, timer reminders and data-limit warnings.
+- **Notifications:** to show the firewall status, the pause button, new-app alerts, timer reminders, data-limit warnings and, only if you turn it on, a daily summary.
 - **Foreground service:** to keep the firewall running.
 - **Start at boot:** to bring protection back after a restart if it was on before, or to tell you that it stayed off. You can turn off Start On Boot in Settings.
 - **Network state:** to apply Wi-Fi and mobile-data rules.
